@@ -1,0 +1,8 @@
+{
+  "name": "Exclusive Thumamina",
+  "description": "Reliable personal shopping and sourcing services, bringing products from Gauteng closer to customers across South Africa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
