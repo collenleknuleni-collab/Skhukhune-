@@ -53,7 +53,7 @@ export function HeroSection() {
           <div className="overflow-hidden rounded-xl border border-[#C9A96E]/35 bg-[#1B1A18]">
             <img
               src={BUSINESS_CONFIG.images.heroPrimary}
-              alt="Charcoal upholstered panel headboard and bed sourced by Exclusive Thumamina"
+              alt="Charcoal channel couches, gold-frame bouclé armchairs, and marble-top coffee table sourced by Exclusive Thumamina"
               referrerPolicy="no-referrer"
               className="aspect-[4/3] w-full object-cover transition-transform duration-500 hover:scale-[1.02]"
             />
@@ -62,7 +62,7 @@ export function HeroSection() {
             <div className="overflow-hidden rounded-xl border border-[#C9A96E]/25 bg-[#1B1A18]">
               <img
                 src={BUSINESS_CONFIG.images.heroSecondaryOne}
-                alt="Cream upholstered channel-tufted bed sourced and delivered by Exclusive Thumamina"
+                alt="Charcoal textured bouclé channel bed with tall vertical-panel headboard"
                 referrerPolicy="no-referrer"
                 className="aspect-[4/3] w-full object-cover transition-transform duration-500 hover:scale-[1.02]"
               />
@@ -70,7 +70,7 @@ export function HeroSection() {
             <div className="overflow-hidden rounded-xl border border-[#C9A96E]/25 bg-[#1B1A18]">
               <img
                 src={BUSINESS_CONFIG.images.heroSecondaryTwo}
-                alt="Wrapped three-door wardrobe loaded for interprovincial taxi transport"
+                alt="Cream channel-tufted bouclé L-shaped couch and round white pedestal coffee tables"
                 referrerPolicy="no-referrer"
                 className="aspect-[4/3] w-full object-cover transition-transform duration-500 hover:scale-[1.02]"
               />

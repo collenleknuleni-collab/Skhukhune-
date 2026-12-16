@@ -2,13 +2,21 @@ import { useState, useEffect } from 'react';
 import { ChevronLeft, ChevronRight, Expand, X } from 'lucide-react';
 import { BUSINESS_CONFIG } from '../data/businessConfig';
 
-type GalleryCategory = 'All' | 'Bedroom & Storage' | 'Dining & Seating' | 'Wrapped & Dispatch';
+type GalleryCategory =
+  | 'All'
+  | 'Beds & Headboards'
+  | 'Lounges & Tables'
+  | 'Dining & Chairs'
+  | 'Wardrobes & Pedestals'
+  | 'Homeware & Interiors';
 
 const CATEGORIES: GalleryCategory[] = [
   'All',
-  'Bedroom & Storage',
-  'Dining & Seating',
-  'Wrapped & Dispatch',
+  'Beds & Headboards',
+  'Lounges & Tables',
+  'Dining & Chairs',
+  'Wardrobes & Pedestals',
+  'Homeware & Interiors',
 ];
 
 export function GallerySection() {
@@ -61,8 +69,9 @@ export function GallerySection() {
               Exclusive Thumamina Runner Gallery
             </h2>
             <p className="mt-3 text-base leading-relaxed text-[#4A4741]">
-              Explore real furniture pieces, bedroom suites, dining sets, and wrapped orders
-              sourced in Gauteng and dispatched to customers across South Africa.
+              Explore bespoke beds, headboards, lounge suites, dining sets, wardrobes, coffee
+              tables, and homeware sourced in Gauteng and dispatched to customers across South
+              Africa.
             </p>
           </div>
 
@@ -124,9 +133,14 @@ export function GallerySection() {
                   <img
                     src={photo.src}
                     alt={photo.alt}
+                    loading={index < 4 ? 'eager' : 'lazy'}
                     referrerPolicy="no-referrer"
                     className={`w-full object-cover transition-transform duration-300 group-hover:scale-[1.03] ${
-                      useFeaturedSpan ? 'aspect-[16/10]' : 'aspect-[4/5]'
+                      useFeaturedSpan
+                        ? 'aspect-[16/10]'
+                        : activeCategory === 'All'
+                          ? 'aspect-[4/5]'
+                          : 'aspect-square'
                     }`}
                   />
                   <span
